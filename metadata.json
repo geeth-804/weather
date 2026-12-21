@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Weather",
+  "description": "Real-time weather forecasts, hourly trends, 7-day outlooks, solar cycles, and air quality powered by live meteorological APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
