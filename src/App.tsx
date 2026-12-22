@@ -16,6 +16,9 @@ import {
 import { AirQualityCard } from './components/AirQualityCard';
 import { DailyForecastList } from './components/DailyForecastList';
 import { HourlyChart } from './components/HourlyChart';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { PublisherCard } from './components/PublisherCard';
 import { SearchBar } from './components/SearchBar';
 import { SolarCompassPanel } from './components/SolarCompassPanel';
 import { WeatherIcon } from './components/WeatherIcon';
@@ -278,7 +281,7 @@ export default function App() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
             <SearchBar onSelect={handleSelectLocation} savedIds={savedIds} />
 
-            <div className="flex items-center gap-2.5 self-start md:self-auto shrink-0">
+            <div className="flex flex-wrap items-center gap-2.5 self-start md:self-auto shrink-0">
               {/* Unit Segmented Control */}
               <div
                 role="group"
@@ -330,6 +333,8 @@ export default function App() {
                   </>
                 )}
               </button>
+
+              <PWAInstallButton />
             </div>
           </div>
 
@@ -649,6 +654,8 @@ export default function App() {
             </div>
           </div>
         )}
+
+        <PublisherCard />
       </main>
 
       <footer className="border-t border-slate-200/80 dark:border-slate-800/80 mt-8">
@@ -669,6 +676,8 @@ export default function App() {
           )}
         </div>
       </footer>
+
+      <OfflineIndicator />
     </div>
   );
 }
