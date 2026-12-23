@@ -66,7 +66,7 @@ export function PWAInstallButton() {
               <div className="flex items-center gap-3">
                 <img
                   src="/pwa-192x192.png"
-                  alt="Meridian Weather app icon"
+                  alt="Pinpoint app icon"
                   referrerPolicy="no-referrer"
                   className="w-10 h-10 rounded-lg border border-slate-200 dark:border-slate-700 shrink-0"
                 />
@@ -75,7 +75,7 @@ export function PWAInstallButton() {
                     id="install-guide-title"
                     className="text-base font-semibold text-slate-900 dark:text-slate-100"
                   >
-                    Install Meridian Weather
+                    Install Pinpoint
                   </h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
                     Run as a standalone app on your desktop or phone

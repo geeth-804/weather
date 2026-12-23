@@ -15,10 +15,10 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
           id: '/',
-          name: 'Meridian Weather',
-          short_name: 'Meridian',
+          name: 'Pinpoint Live Tracking',
+          short_name: 'Pinpoint',
           description:
-            'Real-time weather forecasts, hourly trends, 7-day outlooks, solar cycles, and air quality powered by live meteorological APIs.',
+            'Real-time mobile GPS tracking on an interactive map with live route trails, speed, accuracy, and QR phone pairing.',
           theme_color: '#0f172a',
           background_color: '#f6f8fb',
           display: 'standalone',
@@ -47,37 +47,8 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,woff,woff2}'],
+          navigateFallbackDenylist: [/^\/api/, /^\/ws/],
           runtimeCaching: [
-            {
-              urlPattern: /^https:\/\/api\.open-meteo\.com\/.*/i,
-              handler: 'NetworkFirst',
-              options: {
-                cacheName: 'open-meteo-forecast-cache',
-                networkTimeoutSeconds: 6,
-                expiration: {
-                  maxEntries: 20,
-                  maxAgeSeconds: 60 * 60 * 6,
-                },
-                cacheableResponse: {
-                  statuses: [0, 200],
-                },
-              },
-            },
-            {
-              urlPattern: /^https:\/\/air-quality-api\.open-meteo\.com\/.*/i,
-              handler: 'NetworkFirst',
-              options: {
-                cacheName: 'open-meteo-air-quality-cache',
-                networkTimeoutSeconds: 6,
-                expiration: {
-                  maxEntries: 20,
-                  maxAgeSeconds: 60 * 60 * 6,
-                },
-                cacheableResponse: {
-                  statuses: [0, 200],
-                },
-              },
-            },
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',

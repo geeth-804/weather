@@ -65,3 +65,36 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Leaflet polish */
+.pinpoint-live-pin {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.dark .leaflet-control-zoom a {
+  background-color: #0f172a !important;
+  color: #e2e8f0 !important;
+  border-color: #1e293b !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.8) !important;
+  color: #475569 !important;
+}
+
+html.dark .leaflet-control-attribution {
+  background: rgba(9, 14, 24, 0.78) !important;
+  color: #94a3b8 !important;
+}
+
+html.dark .leaflet-control-attribution a {
+  color: #7dd3fc !important;
+}
